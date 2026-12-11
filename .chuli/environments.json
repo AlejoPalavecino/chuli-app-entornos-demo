@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "stages": [
+    { "name": "dev", "branch": "develop" },
+    { "name": "preprod", "branch": "release" },
+    { "name": "prod", "deployment": "production", "branch": "main" }
+  ]
+}
