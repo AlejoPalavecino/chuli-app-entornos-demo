@@ -4,6 +4,7 @@
 - **Design:** docs/specs/demo.md
 - **Approval:** approved
 - **Trace mode:** requirements-v1
+- **Evidence mode:** candidate-v1
 
 ## Especificación
 
@@ -21,8 +22,9 @@
 - **Verification:** {"unit":{"kind":"test","target":"demo_test.go"}}
 - **Acceptance:** Status devuelve ok.
 - **Scope:** ["demo.go"]
-- **Evidence:** {"runs":{"unit":{"status":"passed","command":"go test ./...","observed_at":"2026-12-11T14:10:00Z","version":"go1.27.1","result":"PASS ok TestStatus"}}}
+- **Evidence:** {"command":"go test ./...","candidate":"sha256:b4a954b455b44b7a1401d88ff76af79d328a2d0bc9293e76dffea22bc90ba1ae","result":"ok demo PASS (TestStatus) con candidate-v1"}
 - **Blocker:** none
+- **Reopen reason:** Activar candidate-v1 en repo demo
 
 ### TASK-002 — Pruebas del servicio básico
 - **State:** DONE
@@ -32,8 +34,9 @@
 - **Verification:** {"unit":{"kind":"test","target":"demo_test.go"}}
 - **Acceptance:** TestStatus pasa con go test.
 - **Scope:** ["demo_test.go"]
-- **Evidence:** {"runs":{"unit":{"status":"passed","command":"go test ./...","observed_at":"2026-12-11T14:10:00Z","version":"go1.27.1","result":"PASS TestStatus en demo_test.go"}}}
+- **Evidence:** {"command":"go test ./...","candidate":"sha256:9733f88bcf5e28007163a973c306e444b3377071bdeb884423fe6bb9278489b7","result":"TestStatus PASS en demo_test.go con candidate-v1"}
 - **Blocker:** none
+- **Reopen reason:** Activar candidate-v1 en repo demo
 
 ### TASK-003 — Cambio pendiente de evidencia
 - **State:** IN_PROGRESS
@@ -54,5 +57,7 @@
 - **Verification:** {"unit":{"kind":"test","target":"hotfix_test.go"}}
 - **Acceptance:** Base de versión disponible para hotfix.
 - **Scope:** ["hotfix_base.go"]
-- **Evidence:** {"runs":{"unit":{"status":"passed","command":"go test ./...","observed_at":"2026-12-11T14:10:00Z","version":"go1.27.1","result":"Base hotfix_base.go verificada junto a go test ./..."}}}
+- **Evidence:** {"command":"go test ./...","candidate":"sha256:4c41cf5933d15216d97f9f8b4d4a4790a6ca9fa25da9ab85e1e48c47bc6be2b4","result":"hotfix_base.go verificado junto a go test ./..."}
 - **Blocker:** none
+- **Reopen reason:** Activar candidate-v1 en repo demo
+
